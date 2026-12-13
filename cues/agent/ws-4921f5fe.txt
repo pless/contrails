@@ -7,7 +7,7 @@ Goal: find where this camera is and exactly where it points, by matching things 
    Work only from this picture of this camera (or the same picture, attached by the person who sent you). If you cannot open it, say so and stop: do not use any other picture, from this conversation or elsewhere.
 2. Links: image feed https://data.hazcams.com/thumbnails/dickson-tn-us-001/large.jpg (the camera's picture now, if it is still live); camera page https://hazcams.com/station/dickson-tn-us-001; the cue page https://pless.github.io/contrails/cues/#ws-4921f5fe (it needs a browser with JavaScript; everything on it about this camera is in this text)
    what the camera shows: Hazcams (WXLOGIC) elevated weather and wildfire camera; 1920x1080 large.jpg (853x480 medium.webp in Main), live video on the station page
-3. Camera position now: 36.075994, -87.391356; accuracy: exact; source: hazcams.com station data (2026-10-03)
+3. Camera position now: 36.075994, -87.391356, 248 m above sea level; accuracy: exact; source: hazcams.com station data (2026-10-03)
 4. Calibration now: slow (<1 image/min)
    heading 239.0 deg (clockwise from north, where the picture centre points), tilt 15.0 deg (up from horizontal), horizontal field of view unknown
    based on: hazcams.com station list 'bearing' and 'tilt' (operator-published; read 2026-10-06); unchanged since 2026-10-03

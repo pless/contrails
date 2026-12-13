@@ -7,7 +7,7 @@ Goal: find where this camera is and exactly where it points, by matching things 
    Work only from this picture of this camera (or the same picture, attached by the person who sent you). If you cannot open it, say so and stop: do not use any other picture, from this conversation or elsewhere.
 2. Links: image feed http://view.iap.ac.cn:8080/imageview/southwest.jpg (the camera's picture now, if it is still live); camera page http://view.iap.ac.cn:8080/imageview/; the cue page https://pless.github.io/contrails/cues/#ws-144c6dae (it needs a browser with JavaScript; everything on it about this camera is in this text)
    what the camera shows: From 280 m over Beijing's high-rises toward the CCTV tower; about 41% sky
-3. Camera position now: 39.974317, 116.371257, 347 m above sea level; accuracy: approximate; source: the operator's page (view.iap.ac.cn:8080/imageview/): the tower stands at 39°58′N 116°22′E, 49 m above sea level, and the two cameras are on it at 280 m; the point is Windy's for the southwest camera, inside that arc-minute
+3. Camera position now: 39.974317, 116.371257, 329 m above sea level; accuracy: approximate; source: the operator's page (view.iap.ac.cn:8080/imageview/): the tower stands at 39°58′N 116°22′E, 49 m above sea level, and the two cameras are on it at 280 m; the point is Windy's for the southwest camera, inside that arc-minute
 4. Calibration now: slow (<1 image/min)
    heading 225.0 deg (clockwise from north, where the picture centre points), tilt unknown (up from horizontal), horizontal field of view unknown
    based on: the operator's direction name (西南, south-west), coarse

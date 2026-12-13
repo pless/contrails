@@ -7,7 +7,7 @@ Goal: find where this camera is and exactly where it points, by matching things 
    Work only from this picture of this camera (or the same picture, attached by the person who sent you). If you cannot open it, say so and stop: do not use any other picture, from this conversation or elsewhere.
 2. Links: image feed https://data-provider.chmi.cz/api/playableImages/init/web-kamery/pribram (the camera's picture now, if it is still live); camera page https://www.chmi.cz/namerena-data/webkamera/pribram-pribram; the cue page https://pless.github.io/contrails/cues/#ws-6d9f4852 (it needs a browser with JavaScript; everything on it about this camera is in this text)
    what the camera shows: Příbram (JZ); about 78% sky
-3. Camera position now: 49.694559, 14.022207; accuracy: approximate; source: ČHMÚ webcam map (kamery_map.json): the point of the station whose cameras these are, six decimals; shared by the station's cameras
+3. Camera position now: 49.694559, 14.022207, 562 m above sea level; accuracy: approximate; source: ČHMÚ webcam map (kamery_map.json): the point of the station whose cameras these are, six decimals; shared by the station's cameras
 4. Calibration now: slow (<1 image/min)
    heading 225.0 deg (clockwise from north, where the picture centre points), tilt unknown (up from horizontal), horizontal field of view unknown
    based on: compass letters in the camera's name ('JZ'; Czech S north, J south, V east, Z west), taken as 225 deg, not checked

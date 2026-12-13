@@ -7,7 +7,7 @@ Goal: find where this camera is and exactly where it points, by matching things 
    Work only from this picture of this camera (or the same picture, attached by the person who sent you). If you cannot open it, say so and stop: do not use any other picture, from this conversation or elsewhere.
 2. Links: image feed https://clubnautiquesaintmichel.ca/weewx/vantage.jpg (the camera's picture now, if it is still live); camera page https://clubnautiquesaintmichel.ca/weewx/; the cue page https://pless.github.io/contrails/cues/#ws-64410e67 (it needs a browser with JavaScript; everything on it about this camera is in this text)
    what the camera shows: the marina basin, its stone jetties and the St. Lawrence, with Ile d'Orleans and the Laurentians beyond, looking north-west
-3. Camera position now: 46.877580, -70.908068, 15 m above sea level; accuracy: approximate; source: the operator's weather-station page (https://clubnautiquesaintmichel.ca/weewx/, 'Situation geographique': 46 deg 52.72' N, 070 deg 54.54' W, altitude 9 m), the club's station at the marina; Windy's position is 120 m away
+3. Camera position now: 46.877580, -70.908068, 14 m above sea level; accuracy: approximate; source: the operator's weather-station page (https://clubnautiquesaintmichel.ca/weewx/, 'Situation geographique': 46 deg 52.72' N, 070 deg 54.54' W, altitude 9 m), the club's station at the marina; Windy's position is 120 m away
 4. Calibration now: candidate
    heading 315.0 deg (clockwise from north, where the picture centre points), tilt unknown (up from horizontal), horizontal field of view unknown
    based on: Windy listing direction 'North-west' (8 points, set by the camera's owner), coarse

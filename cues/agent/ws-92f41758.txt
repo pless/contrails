@@ -7,7 +7,7 @@ Goal: find where this camera is and exactly where it points, by matching things 
    Work only from this picture of this camera (or the same picture, attached by the person who sent you). If you cannot open it, say so and stop: do not use any other picture, from this conversation or elsewhere.
 2. Links: image feed http://cams.almeso.net/lapses/hamilton/lapseimage.jpg (the camera's picture now, if it is still live); camera page none; the cue page https://pless.github.io/contrails/cues/#ws-92f41758 (it needs a browser with JavaScript; everything on it about this camera is in this text)
    what the camera shows: Alabama Mesonet station camera; sky fraction not yet assessed
-3. Camera position now: 34.127725, -87.962774; accuracy: exact; source: Alabama Mesonet (almeso.net), via WorldScope Main
+3. Camera position now: 34.127725, -87.962774, 223 m above sea level; accuracy: exact; source: Alabama Mesonet (almeso.net), via WorldScope Main
 4. Calibration now: candidate (back from skip 2026-11-11: Robert keeps the cameras with 30-35 % sky; a star model is in its folder); was: skip: sky 32% < 35% (SegFormer, median of 3 daylight frames, 2026-10-12); pointing from stars (the dense night of 2026-10-11 and the earlier nights pooled agree) kept
    heading 228.2 deg (clockwise from north, where the picture centre points), tilt -8.6 deg (up from horizontal), horizontal field of view 77.7 deg
    based on: stars, pooled blind star solver: the dense night of 2026-10-11 against all earlier stored nights pooled (no single earlier night holds 10 stars) (star_joint 2026-10-12); roll -1.97; altitude = terrain + 10 m; sky 32% measured 2026-10-12 (SegFormer, median of 3 daylight frames [29, 32, 32]); a pan-tilt camera (Alabama Mesonet): this is its home view

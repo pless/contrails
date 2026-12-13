@@ -7,7 +7,7 @@ Goal: find where this camera is and exactly where it points, by matching things 
    Work only from this picture of this camera (or the same picture, attached by the person who sent you). If you cannot open it, say so and stop: do not use any other picture, from this conversation or elsewhere.
 2. Links: image feed https://livecameras.gr:30443/live/kala4/playlist.m3u8 (the camera's picture now, if it is still live); camera page https://www.livecameras.gr/up/kalamata4.php; the cue page https://pless.github.io/contrails/cues/#ws-f2b48e1b (it needs a browser with JavaScript; everything on it about this camera is in this text)
    what the camera shows: Live view from Kalamata beach 2; about 53% sky
-3. Camera position now: 37.037271, 22.110707; accuracy: approximate; source: OpenStreetMap Nominatim lookup of 'Καλαμάτα' (city); place level, not the camera spot
+3. Camera position now: 37.037271, 22.110707, 34 m above sea level; accuracy: approximate; source: OpenStreetMap Nominatim lookup of 'Καλαμάτα' (city); place level, not the camera spot
 4. Calibration now: candidate
    heading unknown (clockwise from north, where the picture centre points), tilt unknown (up from horizontal), horizontal field of view unknown
    cues already recorded: 0 map points with a height, 0 without, 0 described only, 0 vertical edges, 0 horizon points

@@ -7,7 +7,7 @@ Goal: find where this camera is and exactly where it points, by matching things 
    Work only from this picture of this camera (or the same picture, attached by the person who sent you). If you cannot open it, say so and stop: do not use any other picture, from this conversation or elsewhere.
 2. Links: image feed https://images.wsdot.wa.gov/airports/PortTownsendE.jpg (the camera's picture now, if it is still live); camera page https://wsdot.com/travel/real-time/cameras; the cue page https://pless.github.io/contrails/cues/#ws-b1df6ed4 (it needs a browser with JavaScript; everything on it about this camera is in this text)
    what the camera shows: Jefferson County International Airport East (Airports, Westbound); about 37% sky
-3. Camera position now: 48.056870, -122.809530; accuracy: approximate; source: Washington State DOT camera list (2026-10-12)
+3. Camera position now: 48.056870, -122.809530, 47 m above sea level; accuracy: approximate; source: Washington State DOT camera list (2026-10-12)
 4. Calibration now: slow (<1 image/min)
    heading unknown (clockwise from north, where the picture centre points), tilt unknown (up from horizontal), horizontal field of view unknown
    cues already recorded: 0 map points with a height, 0 without, 0 described only, 0 vertical edges, 0 horizon points

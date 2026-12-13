@@ -7,7 +7,7 @@ Goal: find where this camera is and exactly where it points, by matching things 
    Work only from this picture of this camera (or the same picture, attached by the person who sent you). If you cannot open it, say so and stop: do not use any other picture, from this conversation or elsewhere.
 2. Links: image feed https://app.mdt.mt.gov/atms/public/rwis/563007#preset-02 (the camera's picture now, if it is still live); camera page https://app.mdt.mt.gov/atms/public/rwis/563007; the cue page https://pless.github.io/contrails/cues/#ws-b9f86ad0 (it needs a browser with JavaScript; everything on it about this camera is in this text)
    what the camera shows: Ekalaka (MT-323 MP 46.8): South; about 46% sky
-3. Camera position now: 45.312000, -104.466570; accuracy: approximate; source: Montana DOT road-weather stations camera list (2026-10-12)
+3. Camera position now: 45.312000, -104.466570, 1139 m above sea level; accuracy: approximate; source: Montana DOT road-weather stations camera list (2026-10-12)
 4. Calibration now: slow (<1 image/min)
    heading 180.0 deg (clockwise from north, where the picture centre points), tilt unknown (up from horizontal), horizontal field of view unknown
    based on: operator's view name (compass word only); the picture in a named slot is not always that view; not checked

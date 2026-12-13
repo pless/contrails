@@ -7,7 +7,7 @@ Goal: find where this camera is and exactly where it points, by matching things 
    Work only from this picture of this camera (or the same picture, attached by the person who sent you). If you cannot open it, say so and stop: do not use any other picture, from this conversation or elsewhere.
 2. Links: image feed https://santander.rs1.tendsys.net/images/live.jpg (the camera's picture now, if it is still live); camera page https://www.webcamsantander.es/; the cue page https://pless.github.io/contrails/cues/#ws-fe7ec348 (it needs a browser with JavaScript; everything on it about this camera is in this text)
    what the camera shows: rooftops of Santander to the bay and the hills beyond; a data overlay at the bottom left; about 39% sky
-3. Camera position now: 43.464722, -3.804444; accuracy: approximate; source: Windy webcams API position (webcam 1642410107), set by the camera's owner on Windy; read 2026-10-22; altitude terrain (AWS terrain tiles, zoom 12) + 10 m
+3. Camera position now: 43.464722, -3.804444, 59 m above sea level; accuracy: approximate; source: Windy webcams API position (webcam 1642410107), set by the camera's owner on Windy; read 2026-10-22; altitude terrain (AWS terrain tiles, zoom 12) + 10 m
 4. Calibration now: candidate
    heading unknown (clockwise from north, where the picture centre points), tilt unknown (up from horizontal), horizontal field of view unknown
    cues already recorded: 0 map points with a height, 0 without, 0 described only, 0 vertical edges, 0 horizon points

@@ -11,7 +11,7 @@ Goal: find where this camera is and exactly where it points, by matching things 
 4. Calibration now: candidate
    heading 215.0 deg (clockwise from north, where the picture centre points), tilt unknown (up from horizontal), horizontal field of view unknown
    based on: WeatherSTEM station.json (heading = azimuth deg, tilt = elevation_angle deg); sanity-check before trusting; its elevation_angle is exactly 45.0, the value half the network carries (an unedited default), so no tilt is recorded
-   cues already recorded: 0 map points with a height, 0 without, 0 described only, 0 vertical edges, 0 horizon points
+   cues already recorded: 3 map points with a height, 4 without, 0 described only, 0 vertical edges, 0 horizon points
    what would help most here: horizon + landmark (a picture a minute or faster; no calibrated fast camera within 259 km; flat or coastal view: click the horizon and one landmark; central USA, a picture a minute or faster)
 
 Please return what you can find with high confidence:

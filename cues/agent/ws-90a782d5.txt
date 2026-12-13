@@ -7,7 +7,7 @@ Goal: find where this camera is and exactly where it points, by matching things 
    Work only from this picture of this camera (or the same picture, attached by the person who sent you). If you cannot open it, say so and stop: do not use any other picture, from this conversation or elsewhere.
 2. Links: image feed https://www.nps.gov/webcams-isro/middleislands.jpg (the camera's picture now, if it is still live); camera page https://www.nps.gov/media/webcam/view.htm?id=A3F24CFE-E4F1-7EB2-F802285F953253C2; the cue page https://pless.github.io/contrails/cues/#ws-90a782d5 (it needs a browser with JavaScript; everything on it about this camera is in this text)
    what the camera shows: Middle Islands Passage Webcam; about 49% sky
-3. Camera position now: 48.108477, -88.606488; accuracy: approximate; source: National Park Service webcam list (developer.nps.gov): the peak of Mount Ojibway (Ojibway Tower), as the description says; not checked
+3. Camera position now: 48.108477, -88.606488, 351 m above sea level; accuracy: approximate; source: National Park Service webcam list (developer.nps.gov): the peak of Mount Ojibway (Ojibway Tower), as the description says; not checked
 4. Calibration now: slow (<1 image/min)
    heading 135.0 deg (clockwise from north, where the picture centre points), tilt unknown (up from horizontal), horizontal field of view unknown
    based on: operator's description ('a southeastern vantage point' from Ojibway Tower), not checked

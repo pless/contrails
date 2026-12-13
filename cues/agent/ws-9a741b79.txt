@@ -7,7 +7,7 @@ Goal: find where this camera is and exactly where it points, by matching things 
    Work only from this picture of this camera (or the same picture, attached by the person who sent you). If you cannot open it, say so and stop: do not use any other picture, from this conversation or elsewhere.
 2. Links: image feed http://cams.almeso.net/lapses/madisoncrossroads/lapseimage.jpg (the camera's picture now, if it is still live); camera page none; the cue page https://pless.github.io/contrails/cues/#ws-9a741b79 (it needs a browser with JavaScript; everything on it about this camera is in this text)
    what the camera shows: Alabama Mesonet station camera; sky fraction not yet assessed
-3. Camera position now: 34.915320, -86.716500; accuracy: exact; source: Alabama Mesonet (almeso.net), via WorldScope Main
+3. Camera position now: 34.915320, -86.716500, 272 m above sea level; accuracy: exact; source: Alabama Mesonet (almeso.net), via WorldScope Main
 4. Calibration now: candidate
    heading 225.0 deg (clockwise from north, where the picture centre points), tilt unknown (up from horizontal), horizontal field of view unknown
    based on: picture label 'SW' (16-point pan readout, +-11 deg, north unchecked), same label 2026-10-02..09; view shifts up to 4 px of 960 between days (almeso/labels.py 2026-10-10)

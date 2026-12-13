@@ -7,7 +7,7 @@ Goal: find where this camera is and exactly where it points, by matching things 
    Work only from this picture of this camera (or the same picture, attached by the person who sent you). If you cannot open it, say so and stop: do not use any other picture, from this conversation or elsewhere.
 2. Links: image feed https://skylapser.com/allsky/webcams/webcam_east.jpg (the camera's picture now, if it is still live); camera page https://www.skylapser.com/; the cue page https://pless.github.io/contrails/cues/#ws-511cef5a (it needs a browser with JavaScript; everything on it about this camera is in this text)
    what the camera shows: Open sky over a low strip of the Taos Plateau, mountains along the horizon at the left and right; about 96% sky
-3. Camera position now: 36.549167, -105.813333; accuracy: exact; source: the operator's coordinates: its Allsky page's settings (latitude 36.5493N, longitude 105.8133W; https://skylapser.com/allsky/) and the home page (36°32′57″ N, 105°48′48″ W, near Tres Piedras NM); the webcams stand at the same observatory; altitude terrain (AWS terrain tiles, zoom 12) + 10 m
+3. Camera position now: 36.549167, -105.813333, 2269 m above sea level; accuracy: exact; source: the operator's coordinates: its Allsky page's settings (latitude 36.5493N, longitude 105.8133W; https://skylapser.com/allsky/) and the home page (36°32′57″ N, 105°48′48″ W, near Tres Piedras NM); the webcams stand at the same observatory; altitude terrain (AWS terrain tiles, zoom 12) + 10 m
 4. Calibration now: candidate
    heading 90.0 deg (clockwise from north, where the picture centre points), tilt unknown (up from horizontal), horizontal field of view 100.0 deg
    based on: the camera's burned-in label 'Deep Sage 9 East' (rough)
